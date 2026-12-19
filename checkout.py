@@ -8,6 +8,6 @@ def shipping_fee(subtotal: int) -> int:
     """Orders of ₹500 or more ship free."""
     if subtotal < 0:
         raise ValueError("Order subtotal cannot be negative")
-    if subtotal >= FREE_SHIPPING_MINIMUM:
+    if subtotal > FREE_SHIPPING_MINIMUM:
         return 0
     return STANDARD_FEE
